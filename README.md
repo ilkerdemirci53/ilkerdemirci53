@@ -1,13 +1,13 @@
 ![MasterHead](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)
 <h1 align="center">Hi 👋, I'm Ilker Demirci</h1>
-<h3 align="center">A Full-stack Developer.</h3>
+<h3 align="center">A DevOps Engineer.</h3>
 <img align='right' alt='coding' width='400' src='https://64.media.tumblr.com/e5ef5a7b605fa973c69337972e139189/tumblr_pl6g9lGx6l1y0l3cao1_500.gifv' >
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ilkerdemirci53&label=Profile%20views&color=0e75b6&style=flat" alt="ilkerdemirci53" /> </p>
 
 
 - 👨‍💻 All of my projects are available at [https://ilkerdemirci.dev](https://ilkerdemirci.dev)
 
-- 💬 Ask me about **Frontend, Backend**
+- 💬 Ask me about **DevOps, Frontend, Backend**
 
 - 📫 How to reach me **demirci.ilker@hotmail.com**
 
